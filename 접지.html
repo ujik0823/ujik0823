@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>접지 설계</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f7fb;
+    }
+    header {
+      background: #14532d;
+      color: white;
+      padding: 40px;
+      text-align: center;
+    }
+    section {
+      background: white;
+      margin: 20px;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #14532d;
+    }
+    .card-container {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .card {
+      flex: 1 1 220px;
+      background: #dcfce7;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    .highlight {
+      background: #bbf7d0;
+      padding: 15px;
+      border-left: 6px solid #14532d;
+      margin-top: 15px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+    th, td {
+      padding: 10px;
+      text-align: center;
+    }
+    .flow {
+      background: #ecfdf5;
+      padding: 15px;
+      border-radius: 10px;
+      margin-top: 10px;
+      font-family: monospace;
+    }
+    .back-btn {
+      display: inline-block;
+      margin: 20px;
+      padding: 12px 25px;
+      background: #14532d;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🌏 접지 설계</h1>
+  <p>전기 설비의 안전성과 신뢰성을 확보하는 핵심 기술</p>
+</header>
+
+<section>
+  <h2>📌 접지란?</h2>
+  <p>
+    접지는 전기 설비의 금속 부분이나 회로를 대지(땅)와 연결하여 
+    이상 전류를 안전하게 흘려보내는 설계 기술입니다.
+  </p>
+</section>
+
+<section>
+  <h2>⚙️ 접지 설계 목적</h2>
+  <ul>
+    <li>감전 사고 방지</li>
+    <li>설비 보호</li>
+    <li>낙뢰 및 서지 보호</li>
+    <li>전압 안정화</li>
+  </ul>
+
+  <div class="highlight">
+    ✔ 접지는 “안전 + 장비 보호”를 동시에 만족해야 함
+  </div>
+</section>
+
+<section>
+  <h2>🔧 접지 방식 (설계 기준)</h2>
+  <div class="card-container">
+    <div class="card">
+      <h3>TN 방식</h3>
+      <p>중성선과 접지를 함께 사용</p>
+    </div>
+    <div class="card">
+      <h3>TT 방식</h3>
+      <p>독립 접지 시스템</p>
+    </div>
+    <div class="card">
+      <h3>IT 방식</h3>
+      <p>절연된 전원 시스템</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>⚙️ 접지 설계 절차</h2>
+  <div class="flow">
+    토양 분석 → 접지 저항 목표 설정 → 접지극 설계 → 시공 → 측정 및 검증
+  </div>
+
+  <ul>
+    <li>토양 저항률 고려</li>
+    <li>접지 저항 기준 만족</li>
+    <li>환경 조건 반영</li>
+  </ul>
+</section>
+
+<section>
+  <h2>📊 설계 기준 요소</h2>
+  <table>
+    <tr>
+      <th>항목</th>
+      <th>설명</th>
+    </tr>
+    <tr>
+      <td>접지 저항</td>
+      <td>낮을수록 안전 (일반적으로 10Ω 이하 권장)</td>
+    </tr>
+    <tr>
+      <td>토양 저항률</td>
+      <td>접지 성능 결정 요소</td>
+    </tr>
+    <tr>
+      <td>접지극</td>
+      <td>전류를 대지로 방출하는 장치</td>
+    </tr>
+  </table>
+</section>
+
+<section>
+  <h2>🏢 적용 사례</h2>
+  <ul>
+    <li>건물 전기 설비</li>
+    <li>공장 및 산업 설비</li>
+    <li>통신 및 데이터센터</li>
+    <li>낙뢰 보호 시스템</li>
+  </ul>
+</section>
+
+<section>
+  <h2>⚠️ 설계 시 주의사항</h2>
+  <ul>
+    <li>접지 저항 기준 미달 시 위험 증가</li>
+    <li>부식 및 노후화 고려</li>
+    <li>정기 측정 및 유지보수 필수</li>
+  </ul>
+</section>
+
+<a href="index.html" class="back-btn">← 메인으로 돌아가기</a>
+
+</body>
+</html>

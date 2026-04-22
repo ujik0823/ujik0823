@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>전기 설비 설계 안내</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f7fb; }
+    header { background: #1e3a8a; color: white; padding: 40px; text-align: center; }
+    section { padding: 40px; margin: 20px; background: white; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+    h2 { color: #1e3a8a; }
+    .card-container { display: flex; gap: 20px; flex-wrap: wrap; }
+    .card { flex: 1 1 200px; background: #e0ecff; padding: 20px; border-radius: 10px; text-decoration: none; color: black; }
+    .card:hover { background: #c7dbff; }
+    footer { text-align: center; padding: 20px; background: #1e3a8a; color: white; }
+      .safety .card {
+      background: #fee2e2;
+    }
+    .safety .card:hover {
+      background: #ffe4e6;
+    }
+    .ground {
+      background: #dcfce7 !important;
+    }
+    .ground:hover {
+      background: #bbf7d0 !important;
+    }
+    .safety .card:hover {
+      background: #fecaca;
+    }
+
+    footer { text-align: center; padding: 20px; background: #1e3a8a; color: white; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>⚡ 안전하고 효율적인 전기 설비 설계</h1>
+  <p>전기 설비의 구조와 안전 요소를 쉽게 이해하세요</p>
+</header>
+
+<section>
+  <h2>📌 전기 설비란?</h2>
+  <p>전기 설비는 전력을 생산, 변환, 전달, 분배하는 모든 장치를 의미합니다.</p>
+</section>
+
+<section>
+  <h2>🔧 주요 구성 요소 (클릭하세요)</h2>
+  <div class="card-container">
+    <a href="변압기.html" class="card">
+      <h3>변압기</h3>
+      <p>전압 변환 장치</p>
+    </a>
+    <a href="배전반.html" class="card">
+      <h3>배전반</h3>
+      <p>전력 분배 장치</p>
+    </a>
+    <a href="차단기.html" class="card">
+      <h3>차단기</h3>
+      <p>안전 보호 장치</p>
+    </a>
+  </div>
+</section>
+
+<section>
+  <h2>🛠 설계 과정 (흐름도)</h2>
+  <div class="flow-wrap">
+    <div class="flow-box">계획</div>
+    <div class="arrow">→</div>
+    <div class="flow-box">설계</div>
+    <div class="arrow">→</div>
+    <div class="flow-box">시공</div>
+    <div class="arrow">→</div>
+    <div class="flow-box">시험/검증</div>
+    <div class="arrow">→</div>
+    <div class="flow-box">유지보수</div>
+  </div>
+</section>
+
+<style>
+.flow-wrap{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:10px;
+}
+.flow-box{
+  background:#e0ecff;
+  padding:15px 20px;
+  border-radius:10px;
+  font-weight:bold;
+  box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+.arrow{
+  font-size:20px;
+  font-weight:bold;
+}
+</style>
+
+<section class="safety">
+  <h2>안전 설계 요소</h2>
+  <div class="card-container">
+    <a href="과전류.html" class="card">
+      <h3>과전류 보호</h3>
+    </a>
+    <a href="접지.html" class="card ground">
+      <h3>접지</h3>
+    </a>
+    <a href="화재 예방.html" class="card">
+      <h3>화재 예방</h3>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 전기 설비 안내 페이지</p>
+</footer>
+
+</body>
+</html>

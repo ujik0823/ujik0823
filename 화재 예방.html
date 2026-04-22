@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>화재 예방 설계</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f7fb;
+    }
+    header {
+      background: #b91c1c;
+      color: white;
+      padding: 40px;
+      text-align: center;
+    }
+    section {
+      background: white;
+      margin: 20px;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #b91c1c;
+    }
+    .card-container {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .card {
+      flex: 1 1 220px;
+      background: #fee2e2;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    .highlight {
+      background: #ffe4e6;
+      padding: 15px;
+      border-left: 6px solid #b91c1c;
+      margin-top: 15px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+    th, td {
+      padding: 10px;
+      text-align: center;
+    }
+    .flow {
+      background: #fef2f2;
+      padding: 15px;
+      border-radius: 10px;
+      margin-top: 10px;
+      font-family: monospace;
+    }
+    .back-btn {
+      display: inline-block;
+      margin: 20px;
+      padding: 12px 25px;
+      background: #b91c1c;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🔥 화재 예방 설계</h1>
+  <p>전기 설비 설계에서 화재를 예방하기 위한 핵심 기술</p>
+</header>
+
+<section>
+  <h2>📌 전기 화재란?</h2>
+  <p>
+    전기 화재는 과전류, 합선, 절연 열화 등으로 인해 발생하는 화재로, 
+    설계 단계에서 예방이 가능한 대표적인 사고입니다.
+  </p>
+</section>
+
+<section>
+  <h2>🔥 화재 발생 원인 (설계 관점)</h2>
+  <ul>
+    <li>과전류 및 과부하</li>
+    <li>전선 절연 파괴</li>
+    <li>접촉 불량 (아크 발생)</li>
+    <li>접지 불량</li>
+  </ul>
+
+  <div class="highlight">
+    ✔ 대부분의 전기 화재는 “설계 미흡”에서 시작됨
+  </div>
+</section>
+
+<section>
+  <h2>⚙️ 화재 예방 설계 원리</h2>
+  <div class="flow">
+    부하 계산 → 전선 선정 → 보호장치 적용 → 접지 설계 → 열 관리 → 점검 시스템
+  </div>
+
+  <ul>
+    <li>과열 방지</li>
+    <li>전류 제한</li>
+    <li>아크 차단</li>
+  </ul>
+</section>
+
+<section>
+  <h2>🔧 주요 예방 설계 요소</h2>
+  <div class="card-container">
+    <div class="card">
+      <h3>과전류 보호</h3>
+      <p>차단기 및 퓨즈로 전류 제한</p>
+    </div>
+    <div class="card">
+      <h3>접지 시스템</h3>
+      <p>이상 전류를 안전하게 방출</p>
+    </div>
+    <div class="card">
+      <h3>절연 설계</h3>
+      <p>전선 및 설비 절연 유지</p>
+    </div>
+    <div class="card">
+      <h3>배선 설계</h3>
+      <p>과열 방지 및 공간 확보</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>📊 설계 기준 요소</h2>
+  <table>
+    <tr>
+      <th>항목</th>
+      <th>설명</th>
+    </tr>
+    <tr>
+      <td>허용 전류</td>
+      <td>전선이 견딜 수 있는 최대 전류</td>
+    </tr>
+    <tr>
+      <td>절연 등급</td>
+      <td>온도 및 전압에 대한 내성</td>
+    </tr>
+    <tr>
+      <td>차단 특성</td>
+      <td>이상 시 빠른 차단 여부</td>
+    </tr>
+  </table>
+</section>
+
+<section>
+  <h2>🏢 적용 사례</h2>
+  <ul>
+    <li>건물 전기 설비</li>
+    <li>공장 생산 라인</li>
+    <li>데이터센터 전력 시스템</li>
+    <li>스마트홈 전기 설계</li>
+  </ul>
+</section>
+
+<section>
+  <h2>⚠️ 설계 시 주의사항</h2>
+  <ul>
+    <li>전선 용량 부족 설계 금지</li>
+    <li>보호장치 미설치 금지</li>
+    <li>정기 점검 시스템 설계 필수</li>
+  </ul>
+</section>
+
+<a href="index.html" class="back-btn">← 메인으로 돌아가기</a>
+
+</body>
+</html>

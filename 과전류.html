@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>과전류 보호 설계</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f7fb;
+    }
+    header {
+      background: #7f1d1d;
+      color: white;
+      padding: 40px;
+      text-align: center;
+    }
+    section {
+      background: white;
+      margin: 20px;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #7f1d1d;
+    }
+    .card-container {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .card {
+      flex: 1 1 220px;
+      background: #fee2e2;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    .highlight {
+      background: #ffe4e6;
+      padding: 15px;
+      border-left: 6px solid #7f1d1d;
+      margin-top: 15px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+    th, td {
+      padding: 10px;
+      text-align: center;
+    }
+    .flow {
+      background: #fef2f2;
+      padding: 15px;
+      border-radius: 10px;
+      margin-top: 10px;
+      font-family: monospace;
+    }
+    .back-btn {
+      display: inline-block;
+      margin: 20px;
+      padding: 12px 25px;
+      background: #7f1d1d;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>⚠️ 과전류 보호 설계</h1>
+  <p>전기 설비 설계에서 필수적인 안전 보호 시스템</p>
+</header>
+
+<section>
+  <h2>📌 설계에서의 과전류 보호란?</h2>
+  <p>
+    전기 설비 설계에서 과전류 보호는 회로에 흐르는 전류가 허용치를 초과할 경우 
+    설비를 보호하고 화재를 예방하기 위해 필수적으로 적용되는 안전 설계 요소입니다.
+  </p>
+</section>
+
+<section>
+  <h2>🔥 과전류 발생 원인 (설계 관점)</h2>
+  <ul>
+    <li>부하 계산 오류</li>
+    <li>전선 용량 부족</li>
+    <li>단락 사고 (Short Circuit)</li>
+    <li>설비 노후 및 절연 열화</li>
+  </ul>
+
+  <div class="highlight">
+    ✔ 설계 단계에서 정확한 부하 계산이 가장 중요
+  </div>
+</section>
+
+<section>
+  <h2>⚙️ 과전류 보호 설계 원리</h2>
+  <div class="flow">
+    부하 계산 → 전선 선정 → 보호장치 선정 → 차단 특성 설정 → 보호 협조
+  </div>
+
+  <ul>
+    <li>정격 전류 설정</li>
+    <li>허용 전류 초과 시 차단</li>
+    <li>선택적 차단 (Selective Protection)</li>
+  </ul>
+</section>
+
+<section>
+  <h2>🔧 보호 장치 선정 기준</h2>
+  <div class="card-container">
+    <div class="card">
+      <h3>차단기 (CB)</h3>
+      <p>재사용 가능, 설비 보호 핵심</p>
+    </div>
+    <div class="card">
+      <h3>퓨즈</h3>
+      <p>빠른 차단, 단락 보호 우수</p>
+    </div>
+    <div class="card">
+      <h3>보호 계전기</h3>
+      <p>정밀 제어 및 고급 보호 시스템</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>📊 설계 기준 요소</h2>
+  <table>
+    <tr>
+      <th>항목</th>
+      <th>설명</th>
+    </tr>
+    <tr>
+      <td>정격 전류</td>
+      <td>회로의 정상 최대 전류</td>
+    </tr>
+    <tr>
+      <td>차단 용량</td>
+      <td>최대 고장 전류 차단 능력</td>
+    </tr>
+    <tr>
+      <td>트립 특성</td>
+      <td>차단기 동작 시간 특성</td>
+    </tr>
+  </table>
+</section>
+
+<section>
+  <h2>🏢 적용 사례</h2>
+  <ul>
+    <li>건물 배전 설계</li>
+    <li>공장 전력 시스템</li>
+    <li>데이터센터 전원 설계</li>
+  </ul>
+</section>
+
+<section>
+  <h2>⚠️ 설계 시 주의사항</h2>
+  <ul>
+    <li>전선 허용 전류 이상 차단기 사용 금지</li>
+    <li>보호 협조 미설계 시 전체 정전 위험</li>
+    <li>여유율 고려한 설계 필수</li>
+  </ul>
+</section>
+
+<a href="index.html" class="back-btn">← 메인으로 돌아가기</a>
+
+</body>
+</html>
